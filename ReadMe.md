@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1500&color=10B981&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Sneha+Dhuppe+%F0%9F%91%8B" alt="Hi, I'm Sneha Dhuppe" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1500&color=10B981&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Sneha+Dhuppe+%F0%9F%91%8B" alt="Hi, I'm Sneha Dhuppe!" />
 </h1>
 
 <h3 align="center">
