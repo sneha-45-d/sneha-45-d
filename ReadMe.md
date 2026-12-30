@@ -1,18 +1,91 @@
-# 💫 About Me:
-<br> Hello, I'm Sneha Dhuppe. a Final-Year Computer Science Engineering student and aspiring MERN Stack Developer passionate about building modern, scalable, and user-focused web applications.<br><br>- 🚀 Interested in Full Stack Web Development using the MERN stack.<br>- 💻 Skilled in Python and JavaScript, with a focus on problem-solving and DSA in Python.<br>- 🤖 Exploring AI integration and working with LLM APIs to build smarter applications.<br>- 🌱 Continuously learning backend development, databases, and modern web technologies.<br>- 🛠️ Enjoy turning ideas into functional projects and learning through hands-on development.<br>- 🎯 Aspiring to grow as a Software Developer and contribute to impactful real-world projects.<br><br>My goal: To build meaningful software, strengthen my development skills, and keep growing as an engineer.
+# 👋 Hi, I'm Sneha Dhuppe
 
+### 💻 MERN Stack Developer | Python Programmer | AI Integration Enthusiast
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sneha-dhuppe-37b66a370/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Sneha Dhuppe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:snehadhuppe354@gmail.com) 
+I'm a Final-Year Computer Science Engineering student passionate about building modern web applications and solving real-world problems through technology.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sneha-45-d&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sneha-45-d&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sneha-45-d&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I enjoy developing full-stack applications, exploring new technologies, and integrating AI capabilities into practical projects.
+
+## 💫 About Me
+
+- 🎓 Final-Year Computer Science Engineering Student.
+- 🚀 Focused on Full Stack Web Development with the MERN Stack.
+- 💻 Skilled in Python and JavaScript.
+- 🧠 Practicing Data Structures and Algorithms using Python.
+- 🤖 Exploring LLM APIs and integrating AI into web applications.
+- 🛠️ Building practical projects to strengthen my development skills.
+- 🌱 Always learning, experimenting, and improving as a developer.
+- 🎯 Aspiring to become a skilled Software Developer.
+
+## 🚀 Featured Projects
+
+- **CortexAI** – An AI-powered platform for automated content transformation.
+- **SkillSphere** – An e-learning platform built to support technology enthusiasts.
+- **CodeMind** – An AI-powered code analysis and developer productivity platform. *(In Development)*
+
+## 💻 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/sneha-dhuppe-37b66a370/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:snehadhuppe354@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="tel:+918766483425">
+<img src="https://img.shields.io/badge/Phone-%2B91%208766483425-green?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+<a href="https://github.com/sneha-45-d">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=sneha-45-d&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://streak-stats.demolab.com/?user=sneha-45-d&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneha-45-d&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=sneha-45-d&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <i>"Building, learning, and turning ideas into reality."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sneha-45-d&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
