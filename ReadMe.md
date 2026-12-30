@@ -1,101 +1,53 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=800&color=10B981&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B;I'm;Sneha;Dhuppe;MERN+Stack+Developer+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1500&color=10B981&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Sneha+Dhuppe+%F0%9F%91%8B" alt="Hi, I'm Sneha Dhuppe" />
 </h1>
 
 <h3 align="center">
-  Final-Year Computer Science Engineering Student
+  💻 MERN Stack Developer
 </h3>
 
 <p align="center">
-  Passionate about building modern web applications, solving problems and integrating AI into real-world projects.
+  <em>Turning ideas into interactive digital experiences.</em>
 </p>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=sneha-45-d">
-    <img src="https://komarev.com/ghpvc/?username=sneha-45-d&label=Profile%20Views&color=10B981&style=flat" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,50:10B981,100:D4A72C&height=2&section=header" width="80%" />
 </p>
 
----
+## ✨ About Me
 
-## 💫 About Me
+Hey there! I'm Sneha, a Final-Year Computer Science Engineering student who loves creating, experimenting and building things with technology.
 
-- 🎓 Final-Year Computer Science Engineering Student.
-- 🚀 Aspiring MERN Stack Developer passionate about Full Stack Development.
-- 💻 Skilled in Python and JavaScript.
-- 🧠 Practicing Data Structures and Algorithms using Python.
-- 🤖 Exploring LLM APIs and integrating AI into web applications.
-- 🛠️ Enjoy building practical projects and solving real-world problems.
-- 🌱 Always learning and improving my development skills.
-- 🎯 Aspiring to grow as a Software Developer.
+- 🚀 Passionate about Full Stack Web Development.
+- 💻 Working with JavaScript, Python and the MERN Stack.
+- 🧠 Exploring Data Structures and Algorithms using Python.
+- 🤖 Interested in integrating AI into real-world applications.
+- 🌱 Always curious to learn something new and improve my skills.
+- 🎯 Focused on becoming a better developer every day.
 
-## 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-### 1. CortexAI
-AI-powered platform for automated content transformation.
-
-🔗 [View Project](https://cortex-ai-dusky-tau.vercel.app/)
-
-### 2. SkillSphere
-An e-learning platform built for technology enthusiasts.
-
-🔗 [View Project](https://skill-sphere-three-gray.vercel.app/)
-
-### 3. CodeMind
-AI-powered code analysis and developer productivity platform.
-
-<em>Currently in development 🚧</em>
-
-## 💻 Tech Stack
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,express,mongodb,tailwind,bootstrap,vite,git,github,vscode,vercel" />
 </p>
 
-### MERN Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" />
-</p>
+## 🤝 Let's Connect
 
-### Frontend & Styling
-<p>
-  <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,vite" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,postman,vscode" />
-</p>
-
-### AI Integration
-- LLM APIs
-- AI-powered application development
-- REST API Integration
-
-## 🌐 Connect With Me
-
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/sneha-dhuppe-37b66a370/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:snehadhuppe354@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="tel:+918766483425">
-    <img src="https://img.shields.io/badge/Phone-%2B91%208766483425-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+    <img src="https://img.shields.io/badge/Contact_Me-10B981?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
   <a href="https://github.com/sneha-45-d">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
----
-
-<h3 align="center">
-  ✨ Building • Learning • Innovating ✨
-</h3>
-
 <p align="center">
-  <i>"Turning ideas into meaningful digital experiences."</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:10B981,100:D4A72C&height=100&section=footer" width="100%" />
 </p>
